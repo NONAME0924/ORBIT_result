@@ -1,0 +1,52 @@
+{
+  "model_name": "t5-large",
+  "k": 512,
+  "rank": 16,
+  "target_names": [
+    "q",
+    "v"
+  ],
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.1,
+  "epochs": 5,
+  "max_input_length": 128,
+  "max_target_length": 50,
+  "num_val_samples": 32,
+  "template_idx": 0,
+  "seed": 42,
+  "task_order": [
+    "paws",
+    "qasc",
+    "quartz",
+    "story_cloze",
+    "wiki_qa",
+    "winogrande",
+    "wsc"
+  ],
+  "optimizer": "AdamW",
+  "optimizer_source": "Manuscript Appendix B",
+  "provenance": {
+    "kind": "saved_run_config",
+    "source": "outputs/outputs_no_checkpoints/outputs/merge/merge_20260918_100930_475376/config.json",
+    "sha256": "45b518ed9bcfbdd9a3583f6a1ac9350aab0594c86779c27057543cfb243a429e",
+    "processing": "Retained training parameters; local storage paths omitted."
+  },
+  "merging_parameters_recorded_in_csv": {
+    "min_norm": {},
+    "neuromerging": {
+      "keep_ratio": 0.15,
+      "merge_scale": 1.0,
+      "lambda2": 2.4950839401048635
+    },
+    "pcb_github": {
+      "keep_ratio": 0.2,
+      "merge_scale": 1.0
+    },
+    "rms_energy": {},
+    "ties": {
+      "keep_ratio": 0.2,
+      "merge_scale": 1.0
+    }
+  }
+}

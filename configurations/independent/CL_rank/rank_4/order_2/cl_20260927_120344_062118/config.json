@@ -1,0 +1,48 @@
+{
+  "model_name": "t5-large",
+  "k": 512,
+  "rank": 4,
+  "target_names": [
+    "q",
+    "v"
+  ],
+  "seed": 42,
+  "learning_rate": 0.001,
+  "weight_decay": 0.1,
+  "epochs": 5,
+  "batch_size": 16,
+  "max_input_length": 128,
+  "max_target_length": 50,
+  "train_size": null,
+  "test_size": null,
+  "task_order": [
+    "dbpedia",
+    "amazon",
+    "agnews",
+    "yahoo"
+  ],
+  "optimizer": "AdamW",
+  "optimizer_source": "Manuscript Appendix B",
+  "provenance": {
+    "kind": "author_confirmed_settings_and_manuscript_appendix",
+    "source": "Author-provided independent training settings; manuscript Appendix B; result CSV metadata.",
+    "processing": "Reconstructed parameter record, not an original saved run config."
+  },
+  "merging_parameters_recorded_in_csv": {
+    "min_norm": {},
+    "neuromerging": {
+      "keep_ratio": 0.15,
+      "merge_scale": 1.0,
+      "lambda2": 2.2085465257646777
+    },
+    "pcb_github": {
+      "keep_ratio": 0.2,
+      "merge_scale": 1.0
+    },
+    "rms_energy": {},
+    "ties": {
+      "keep_ratio": 0.2,
+      "merge_scale": 1.0
+    }
+  }
+}

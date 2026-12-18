@@ -1,0 +1,34 @@
+{
+  "model_name": "t5-large",
+  "k": 512,
+  "rank": 16,
+  "target_names": [
+    "q"
+  ],
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.5,
+  "epochs": 1,
+  "max_input_length": 128,
+  "max_target_length": 50,
+  "seed": 242,
+  "train_size": null,
+  "test_size": null,
+  "task_order": [
+    "dbpedia",
+    "amazon",
+    "yahoo",
+    "agnews"
+  ],
+  "optimizer": "AdamW",
+  "optimizer_source": "Manuscript Appendix B",
+  "provenance": {
+    "kind": "saved_run_config",
+    "source": "CL_tasks/CL_benchmark/order_1/orbit_20261006_111200_027704/config.json",
+    "sha256": "9ac6d3b0237bc1e413f010a4a1bd27972aff646d3e51b591eaa95ca88abc1d79",
+    "processing": "Retained training parameters; local storage paths omitted."
+  },
+  "merging_parameters_recorded_in_csv": {
+    "orbit_sequential": {}
+  }
+}

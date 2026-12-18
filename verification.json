@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "run_count": 138,
+  "raw_csv_count": 273,
+  "tables_with_orbit_values_checked": 8,
+  "numeric_cells_checked": 190,
+  "rounding_tolerance_percent": 0.00500001,
+  "per_table": {
+    "tab:main": {
+      "cells": 16,
+      "maximum_absolute_difference_percent": 0.004780701754384609
+    },
+    "tab:stages": {
+      "cells": 48,
+      "maximum_absolute_difference_percent": 0.0049453572042530425
+    },
+    "tab:merge_tasks": {
+      "cells": 48,
+      "maximum_absolute_difference_percent": 0.004885290148450849
+    },
+    "tab:merge_summary": {
+      "cells": 10,
+      "maximum_absolute_difference_percent": 0.004851100392954777
+    },
+    "tab:cl_merging": {
+      "cells": 10,
+      "maximum_absolute_difference_percent": 0.00484212939087314
+    },
+    "tab:projections": {
+      "cells": 24,
+      "maximum_absolute_difference_percent": 0.0049999999999954525
+    },
+    "tab:rank": {
+      "cells": 24,
+      "maximum_absolute_difference_percent": 0.004853801169590888
+    },
+    "tab:training": {
+      "cells": 10,
+      "maximum_absolute_difference_percent": 0.004780701754384609
+    }
+  },
+  "scope": "ORBIT result cells only. External baselines are attributed manuscript transcriptions; they are not recomputed from ORBIT data."
+}

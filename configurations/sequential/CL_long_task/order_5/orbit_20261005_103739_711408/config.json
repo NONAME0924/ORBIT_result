@@ -1,0 +1,45 @@
+{
+  "model_name": "t5-large",
+  "k": 512,
+  "rank": 16,
+  "target_names": [
+    "q"
+  ],
+  "batch_size": 16,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.5,
+  "epochs": 15,
+  "max_input_length": 128,
+  "max_target_length": 50,
+  "seed": 42,
+  "train_size": 1000,
+  "test_size": 500,
+  "task_order": [
+    "multirc",
+    "boolq",
+    "wic",
+    "mnli",
+    "cb",
+    "copa",
+    "qqp",
+    "rte",
+    "imdb",
+    "sst2",
+    "dbpedia",
+    "agnews",
+    "yelp_polarity",
+    "amazon",
+    "yahoo"
+  ],
+  "optimizer": "AdamW",
+  "optimizer_source": "Manuscript Appendix B",
+  "provenance": {
+    "kind": "saved_run_config",
+    "source": "CL_tasks/CL_long_task/order_5/orbit_20261005_103739_711408/config.json",
+    "sha256": "c83fe07365710f43de36099601f0b1c31414f9f7ce9417fd1a28b7588bdf7535",
+    "processing": "Retained training parameters; local storage paths omitted."
+  },
+  "merging_parameters_recorded_in_csv": {
+    "orbit_sequential": {}
+  }
+}

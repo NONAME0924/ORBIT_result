@@ -1,0 +1,2 @@
+# Store every file byte-for-byte so SHA256SUMS.txt and verify_results.py keep matching after clone.
+* -text

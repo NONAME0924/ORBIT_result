@@ -1,0 +1,359 @@
+{
+  "checked_date": "2026-10-15",
+  "task_count": 22,
+  "source_scope": "Author-confirmed O-LoRA acquisition source for CL/LT; dataset reference pages and helper-code identifiers recorded separately; NLP merging sources unchanged.",
+  "revision_scope": "Only explicitly recorded revisions are stated. Null does not assert a particular dataset version.",
+  "datasets": [
+    {
+      "task": "amazon",
+      "benchmarks": [
+        "Standard CL Benchmark",
+        "Large Number of Tasks"
+      ],
+      "loader_id": "local JSON",
+      "configuration": "SC/amazon",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "source_role": "Experimental dataset acquisition source.",
+      "loader_reference": "ORRS_package/experiments/cl/datasets.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://github.com/cmnfriend/O-LoRA/tree/main/CL_Benchmark",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "agnews",
+      "benchmarks": [
+        "Standard CL Benchmark",
+        "Large Number of Tasks"
+      ],
+      "loader_id": "local JSON",
+      "configuration": "TC/agnews",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "source_role": "Experimental dataset acquisition source.",
+      "loader_reference": "ORRS_package/experiments/cl/datasets.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://github.com/cmnfriend/O-LoRA/tree/main/CL_Benchmark",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "dbpedia",
+      "benchmarks": [
+        "Standard CL Benchmark",
+        "Large Number of Tasks"
+      ],
+      "loader_id": "local JSON",
+      "configuration": "TC/dbpedia",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "source_role": "Experimental dataset acquisition source.",
+      "loader_reference": "ORRS_package/experiments/cl/datasets.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://github.com/cmnfriend/O-LoRA/tree/main/CL_Benchmark",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "yahoo",
+      "benchmarks": [
+        "Standard CL Benchmark",
+        "Large Number of Tasks"
+      ],
+      "loader_id": "local JSON",
+      "configuration": "TC/yahoo",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "source_role": "Experimental dataset acquisition source.",
+      "loader_reference": "ORRS_package/experiments/cl/datasets.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://github.com/cmnfriend/O-LoRA/tree/main/CL_Benchmark",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "mnli",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "glue",
+      "configuration": "mnli",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/nyu-mll/glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "qqp",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "glue",
+      "configuration": "qqp",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/nyu-mll/glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "rte",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "glue",
+      "configuration": "rte",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/nyu-mll/glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "sst2",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "glue",
+      "configuration": "sst2",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/nyu-mll/glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "wic",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "super_glue",
+      "configuration": "wic",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/aps/super_glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "cb",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "super_glue",
+      "configuration": "cb",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/aps/super_glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "copa",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "super_glue",
+      "configuration": "copa",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/aps/super_glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "multirc",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "super_glue",
+      "configuration": "multirc",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/aps/super_glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "boolq",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "super_glue",
+      "configuration": "boolq",
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/aps/super_glue",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "imdb",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "imdb",
+      "configuration": null,
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/stanfordnlp/imdb",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "yelp_polarity",
+      "benchmarks": [
+        "Large Number of Tasks"
+      ],
+      "loader_id": "yelp_polarity",
+      "configuration": null,
+      "source_url": "https://github.com/cmnfriend/O-LoRA",
+      "loader_reference": "long_task_huggingface.py",
+      "run_dataset_revision": null,
+      "dataset_reference_url": "https://huggingface.co/datasets/fancyzhx/yelp_polarity",
+      "source_role": "Experimental dataset acquisition source.",
+      "source_provenance": "Author confirmation"
+    },
+    {
+      "task": "paws",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "paws",
+      "configuration": "labeled_final",
+      "source_url": "https://huggingface.co/datasets/google-research-datasets/paws",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "task_collection_reference": "ties_merging_2023"
+    },
+    {
+      "task": "qasc",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "qasc",
+      "configuration": null,
+      "source_url": "https://huggingface.co/datasets/allenai/qasc",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "task_collection_reference": "ties_merging_2023"
+    },
+    {
+      "task": "quartz",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "quartz",
+      "configuration": null,
+      "source_url": "https://huggingface.co/datasets/allenai/quartz",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "task_collection_reference": "ties_merging_2023"
+    },
+    {
+      "task": "story_cloze",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "story_cloze",
+      "configuration": "2016",
+      "source_url": "https://huggingface.co/datasets/MoE-UNC/story_cloze",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "download_reference": {
+        "mirror": "MoE-UNC/story_cloze",
+        "revision": "09302488a7e3e192b64f4b9f3f3c6d9ccc8f91eb",
+        "provenance": "Current data-preparation script; not asserted as a historical run snapshot."
+      },
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "task_collection_reference": "ties_merging_2023"
+    },
+    {
+      "task": "wiki_qa",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "wiki_qa",
+      "configuration": null,
+      "source_url": "https://huggingface.co/datasets/microsoft/wiki_qa",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "task_collection_reference": "ties_merging_2023"
+    },
+    {
+      "task": "winogrande",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "winogrande",
+      "configuration": "winogrande_xl",
+      "source_url": "https://github.com/allenai/winogrande",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "download_interface": "Hugging Face Datasets: load_dataset('winogrande', 'winogrande_xl')",
+      "task_collection_reference": "ties_merging_2023"
+    },
+    {
+      "task": "wsc",
+      "benchmarks": [
+        "Merging NLP Models"
+      ],
+      "loader_id": "super_glue",
+      "configuration": "wsc.fixed",
+      "source_url": "https://huggingface.co/datasets/aps/super_glue",
+      "loader_reference": "ORRS_experiments/T5_large/Merge/prepare_data.py",
+      "run_dataset_revision": null,
+      "source_provenance": "Project data-preparation and reader code",
+      "source_role": "Dataset source reference for Merging NLP Models.",
+      "reader_reference": "ORRS_experiments/T5_large/Merge/merge_datasets.py",
+      "task_collection_reference": "ties_merging_2023"
+    }
+  ],
+  "dataset_documentation": "DATASETS.md",
+  "task_collection_references": {
+    "ties_merging_2023": {
+      "title": "TIES-Merging: Resolving Interference When Merging Models",
+      "venue": "NeurIPS 2023",
+      "section": "6, Merging Fully Finetuned NLP Models",
+      "pdf_page": 7,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/1644c9af28ab7916874f6fd6228a9bcf-Paper-Conference.pdf",
+      "code_url": "https://github.com/prateeky2806/ties-merging"
+    },
+    "pcb_merging_2024": {
+      "title": "Parameter Competition Balancing for Model Merging",
+      "venue": "NeurIPS 2024",
+      "section": "Appendix D, Merging NLP Tasks",
+      "pdf_page": 23,
+      "url": "https://papers.nips.cc/paper_files/paper/2024/file/99fc8bc48b917c301a80cb74d91c0c06-Paper-Conference.pdf"
+    },
+    "neuromerging_2025": {
+      "title": "To See a World in a Spark of Neuron: Disentangling Multi-Task Interference for Training-Free Model Merging",
+      "venue": "EMNLP 2025",
+      "section": "5.1, Merging NLP Models",
+      "pdf_page": 6,
+      "url": "https://aclanthology.org/2025.emnlp-main.793.pdf"
+    }
+  },
+  "task_collection_reference_scope": "Attribution of the seven-task collection; does not assert identical ORBIT training or merging settings."
+}
