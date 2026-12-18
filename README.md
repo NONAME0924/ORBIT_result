@@ -38,4 +38,4 @@ Standard CL Benchmark（CL）與 Large Number of Tasks（LT）的實驗資料皆
 
 原始 CSV 的數值及內容保持不變。序列式訓練與 Merging NLP Models 共 21 組設定來自同一 run 保存的 config；獨立 CL 的 117 組設定則依作者確認資訊、附錄及 CSV metadata 整理，並明確標示來源。這些設定紀錄不冒充原 run 保存的 config。
 
-此套件用於重算既有實驗結果，分享範圍為結果、設定、資料來源及彙整工具。論文作者為 Kuo-Chung Yu、Yung-Hsiang Hsu；正式公開的 repository、DOI 及資料包授權由作者確認後填寫。
+此套件用於重算既有實驗結果，分享範圍為結果、設定、資料來源及彙整工具。論文作者為 Kuo-Chung Yu、Yung-Hsiang Hsu。
